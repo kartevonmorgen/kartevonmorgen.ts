@@ -210,22 +210,22 @@
     "cancel": "annuleren",
     "edit": "bewerken",
     "unsubscribe": "uitschrijven",
-    "back": "annuleren",
-    "subscribe": "abonneren",
+    "back": "Cancel",
+    "subscribe": "Subscribe",
     "frequencies": {
-      "frequency": "Frequentie",
-      "hour": "Elk uur",
-      "day": "Dagelijks",
-      "week": "Wekelijks",
-      "month": "Maandelijks"
+      "frequency": "Frequency",
+      "hour": "Hourly",
+      "day": "Daily",
+      "week": "Weekly",
+      "month": "Monthly"
     },
     "changeType": {
       "type": "Type",
-      "new": "Nieuw",
+      "new": "New",
       "update": "Update",
-      "all": "Allemaal"
+      "all": "All"
     },
-    "subscriptionName": "Abonnementsnaam"
+    "subscriptionName": "Subscription Name"
   },
   "search-results": {
     "cities": "steden",
@@ -377,5 +377,5 @@
     "colorful": "Kleurrijk",
     "grey": "Grijs"
   },
-  "backToSearch": "Terug naar de zoekresultaten"
+  "backToSearch": "Back to the search results"
 }
