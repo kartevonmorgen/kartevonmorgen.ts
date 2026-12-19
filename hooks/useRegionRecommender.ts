@@ -28,12 +28,13 @@ const useRegionRecommender = (
   })
 
   // there's not term in the regional search input and the regions api has some results
+  // show the project's full region list: `limit` only applies to the geocoder results
   if (
     term.length === 0 &&
     !regionsResponseError &&
     regionsResponse
   ) {
-    return regionsResponse.data.slice(0, limit)
+    return regionsResponse.data
   }
 
   // if nominatim is responding
