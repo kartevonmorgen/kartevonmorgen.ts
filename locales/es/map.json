@@ -213,19 +213,19 @@
     "back": "Cancel",
     "subscribe": "Subscribe",
     "frequencies": {
-      "frequency": "Frecuencia",
-      "hour": "Cada hora",
-      "day": "Diariamente",
-      "week": "Semanalmente",
-      "month": "Mensualmente"
+      "frequency": "Frequency",
+      "hour": "Hourly",
+      "day": "Daily",
+      "week": "Weekly",
+      "month": "Monthly"
     },
     "changeType": {
-      "type": "Tipo",
-      "new": "Nuevo",
-      "update": "Actualización",
-      "all": "Todos"
+      "type": "Type",
+      "new": "New",
+      "update": "Update",
+      "all": "All"
     },
-    "subscriptionName": "Nombre de suscripción"
+    "subscriptionName": "Subscription Name"
   },
   "search-results": {
     "cities": "ciudades",

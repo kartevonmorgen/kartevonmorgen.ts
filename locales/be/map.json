@@ -213,19 +213,19 @@
     "back": "Cancel",
     "subscribe": "Subscribe",
     "frequencies": {
-      "frequency": "Частата",
-      "hour": "Штогадзіну",
-      "day": "Штодня",
-      "week": "Штотыдзень",
-      "month": "Штомесяц"
+      "frequency": "Frequency",
+      "hour": "Hourly",
+      "day": "Daily",
+      "week": "Weekly",
+      "month": "Monthly"
     },
     "changeType": {
-      "type": "Тып",
-      "new": "Новы",
-      "update": "Абнаўленне",
-      "all": "Усе"
+      "type": "Type",
+      "new": "New",
+      "update": "Update",
+      "all": "All"
     },
-    "subscriptionName": "Назва падпіскі"
+    "subscriptionName": "Subscription Name"
   },
   "search-results": {
     "cities": "гарады",
