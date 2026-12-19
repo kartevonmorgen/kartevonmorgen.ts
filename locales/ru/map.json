@@ -213,19 +213,19 @@
     "back": "Cancel",
     "subscribe": "Subscribe",
     "frequencies": {
-      "frequency": "Частота",
-      "hour": "Ежечасно",
-      "day": "Ежедневно",
-      "week": "Еженедельно",
-      "month": "Ежемесячно"
+      "frequency": "Frequency",
+      "hour": "Hourly",
+      "day": "Daily",
+      "week": "Weekly",
+      "month": "Monthly"
     },
     "changeType": {
-      "type": "Тип",
-      "new": "Новый",
-      "update": "Обновление",
-      "all": "Все"
+      "type": "Type",
+      "new": "New",
+      "update": "Update",
+      "all": "All"
     },
-    "subscriptionName": "Название подписки"
+    "subscriptionName": "Subscription Name"
   },
   "search-results": {
     "cities": "города",
